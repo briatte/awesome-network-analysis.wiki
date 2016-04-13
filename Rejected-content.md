@@ -1,0 +1,3 @@
+* __Anything awesome about neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
+* [DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm) – Windows-only, documented as crashing a lot, not updated, probably superseded by better alternatives.
+* [Network Analysis And Visualization](http://networkviz.sourceforge.net/) – Mostly outdated or 404 links to Java libraries that offer less than those listed.
