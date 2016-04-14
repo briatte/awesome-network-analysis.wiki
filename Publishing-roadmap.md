@@ -1,15 +1,17 @@
-1. [ ] Publish a CRAN Task View on Network Analysis with R
-* [ ] Significantly improve the [Wikipedia English entry](https://en.wikipedia.org/wiki/Social_network_analysis_software)
+1. [x] Tell SOCNET
+* [x] [Tell Reddit](https://www.reddit.com/r/sna/comments/4eqvha/a_curated_list_of_awesome_network_analysis/) (/r/sna)
+* [x] [Tell HN](https://news.ycombinator.com/item?id=11496037)
+* [x] Add link in the [Wikipedia English SNA entry](https://en.wikipedia.org/wiki/Social_network_analysis)
+* [x] Add link in the [Wikipedia English SNA Software entry](https://en.wikipedia.org/wiki/Social_network_analysis_software)
+* [ ] Tell French lists:
+  * [ ] fltau-r
+  * [ ] R-soc
+  * [ ] semin-r
+  * [ ] quanti
+* [ ] Tell statnet_help
+* [ ] Publish a CRAN Task View on Network Analysis with R
 * [ ] Publish a review article in the _Connections_ INSNA newsletter
-
-## Mailing-lists to keep informed
-
-* R lists: fltau-r (FR), R-soc (FR), semin-r (FR)
-* General lists: quanti (FR)
-* SNA lists: SOCNET, statnet_help
-
-## Organized sections to keep informed
-
-* ECPR SG Pol Net
-* APSA Pol Net
-* ASA Math Soc
+* Tell organized sections:
+  * [ ] ECPR SG Pol Net
+  * [ ] APSA Pol Net
+  * [ ] ASA Math Soc
