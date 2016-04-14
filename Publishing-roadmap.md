@@ -1,4 +1,4 @@
-1. [x] Tell SOCNET
+* [x] Tell SOCNET
 * [x] [Tell Reddit](https://www.reddit.com/r/sna/comments/4eqvha/a_curated_list_of_awesome_network_analysis/) (/r/sna)
 * [x] [Tell HN](https://news.ycombinator.com/item?id=11496037)
 * [x] [Blog](http://f.briatte.org/r/awesome-network-analysis-list) and [tell Twitter](https://twitter.com/phnk/status/719582434317201408)
@@ -12,7 +12,7 @@
 * [ ] Tell statnet_help
 * [ ] Publish a CRAN Task View on Network Analysis with R
 * [ ] Publish a review article in the _Connections_ INSNA newsletter
-* Tell organized sections:
+* [ ] Tell organized sections:
   * [ ] ECPR SG Pol Net
   * [ ] APSA Pol Net
   * [ ] ASA Math Soc
