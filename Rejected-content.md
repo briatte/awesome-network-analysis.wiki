@@ -13,6 +13,6 @@ These submissions have been rejected from the list after a contributor had a loo
 * __[DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm)__ – Windows-only, documented as crash-prone, not updated, probably superseded by better alternatives.
 * __[IBM SPSS Modeler Social Network Analysis](https://www.ibm.com/support/knowledgecenter/SS3RA7_15.0.0/com.ibm.spss.sna.doc/product_overview.htm)__ - Even the name of the software hurts the eye.
 * __[NetDraw](https://sites.google.com/site/netdrawsoftware/home)__ - Windows-only, still updated but shows no particular awesomeness (sorry).
-* __NetLogo__ ([tutorial](https://archaeologicalnetworks.files.wordpress.com/2013/11/netlogo_networks_tutorial_v2.pdf)). Not awesome.
+* __[NetLogo](https://ccl.northwestern.edu/netlogo/)__ ([tutorial](https://archaeologicalnetworks.files.wordpress.com/2013/11/netlogo_networks_tutorial_v2.pdf)). Not awesome (the ABM might disagree).
 * __[Network Analysis And Visualization](http://networkviz.sourceforge.net/)__ – Mostly outdated or 404 links to Java libraries that offer less than those listed.
 * __[SAS Social Network Analysis](https://support.sas.com/software/products/sna/)__ - Windows-only, not about network analysis.
