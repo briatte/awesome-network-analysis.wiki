@@ -4,7 +4,7 @@
 * __Anything awesome about neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
 * __Anything copy-pasted from the [Wikipedia English entry on SNA software](https://en.wikipedia.org/wiki/Social_network_analysis_software)__, which is [embarrassingly bad](https://en.wikipedia.org/wiki/Talk:Social_network_analysis_software).
 * __Anything too expensive for undergraduate students__ – Exceptions:
-  * Software bought by universities (e.g. MATLAB, Stata, UCINET).
+  * Software bought by universities (e.g. ArcGIS, MATLAB, Stata, UCINET).
   * Software bought by public (e.g. military) institutions.
 
 ## Specific rejections
