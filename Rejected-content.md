@@ -11,4 +11,5 @@
 
 These submissions have been rejected from the list after a contributor had a look at them:
 * __[DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm)__ – Windows-only, documented as crash-prone, not updated, probably superseded by better alternatives.
+* __[NetDraw](https://sites.google.com/site/netdrawsoftware/home)__ - Windows-only, still updated but shows no particular awesomeness (sorry).
 * __[Network Analysis And Visualization](http://networkviz.sourceforge.net/)__ – Mostly outdated or 404 links to Java libraries that offer less than those listed.
