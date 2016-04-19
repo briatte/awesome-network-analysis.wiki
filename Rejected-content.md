@@ -17,3 +17,4 @@ These submissions have been rejected from the list after a contributor had a loo
 * __[NetLogo](https://ccl.northwestern.edu/netlogo/)__ ([tutorial](https://archaeologicalnetworks.files.wordpress.com/2013/11/netlogo_networks_tutorial_v2.pdf)). Not awesome, though the ABM crowd might disagree.
 * __[Network Analysis And Visualization](http://networkviz.sourceforge.net/)__ – Mostly outdated or 404 links to Java libraries that offer less than those listed.
 * __[SAS Social Network Analysis](https://support.sas.com/software/products/sna/)__ - Windows-only, not about network analysis.
+* __Most entries from [this list](http://www.gmw.rug.nl/~huisman/sna/software.html)__ are no longer maintained, 404, or not really awesome.
