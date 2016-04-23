@@ -18,6 +18,7 @@ These submissions have been rejected from the list after a contributor had a loo
 
 ### Software
 * __[DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm)__ – Windows-only, documented as crash-prone, not updated, probably superseded by better alternatives.
+* __[EgoWeb](http://www.rand.org/methods/egoweb.html)__ (RAND): Open-source, but no source online.
 * __[IBM SPSS Modeler Social Network Analysis](https://www.ibm.com/support/knowledgecenter/SS3RA7_15.0.0/com.ibm.spss.sna.doc/product_overview.htm)__ - Even the name of the software hurts the eye.
 * __[KeyLines](http://cambridge-intelligence.com/keylines/)__ - Nice, but probably too expensive.
 * __[NetDraw](https://sites.google.com/site/netdrawsoftware/home)__ - Windows-only, still updated but shows no particular awesomeness (sorry).
