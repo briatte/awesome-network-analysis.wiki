@@ -10,7 +10,13 @@
 
 ## Specific rejections
 
-These submissions have been rejected from the list after a contributor had a look at them:
+These submissions have been rejected from the list after a contributor had a look at them.
+
+### Conferences
+
+* __[Complex Systems Society / European Conference on Complex Systems](http://cssociety.org/)__ - Largely about, but not strictly about, complex networks.
+
+### Software
 * __[DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm)__ – Windows-only, documented as crash-prone, not updated, probably superseded by better alternatives.
 * __[IBM SPSS Modeler Social Network Analysis](https://www.ibm.com/support/knowledgecenter/SS3RA7_15.0.0/com.ibm.spss.sna.doc/product_overview.htm)__ - Even the name of the software hurts the eye.
 * __[KeyLines](http://cambridge-intelligence.com/keylines/)__ - Nice, but probably too expensive.
