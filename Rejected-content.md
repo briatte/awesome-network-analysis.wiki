@@ -1,7 +1,7 @@
 ## Systematic rejections
 
 * __Anything awesome about combinatorics__ – Off-topic, but likely to fit in the [Awesome Math](https://github.com/rossant/awesome-math#combinatorics) list.
-* __Anything awesome about neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
+* __Anything awesome about (computational) neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
 * __Anything awesome about text re-use__ - Off-topic, even though it's a fascinating way to construct ties between writers.
 * __Anything copy-pasted from the [Wikipedia English entry on SNA software](https://en.wikipedia.org/wiki/Social_network_analysis_software)__, which is [embarrassingly bad](https://en.wikipedia.org/wiki/Talk:Social_network_analysis_software).
 * __Anything too expensive for undergraduate students__ – Exceptions:
@@ -29,3 +29,8 @@ These submissions have been rejected from the list after a contributor had a loo
 * __[yEd / yFiles](https://www.yworks.com/products/yed)__ - Online and offline diagram editor, not free.
 
 Also, __most entries from [this list](http://www.gmw.rug.nl/~huisman/sna/software.html)__ are no longer maintained, 404, or not really awesome.
+
+#### R packages
+
+* [Blaunet](https://cran.r-project.org/web/packages/Blaunet/index.html) ([tutorial](https://www.facebook.com/download/preview/2016564531902481)) - Not strictly about networks, despite being applicable to them.
+* [egonetR](https://github.com/tilltnet/egonetR)
