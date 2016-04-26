@@ -18,6 +18,7 @@ These submissions have been rejected from the list after a contributor had a loo
 
 ### Software
 * __[DAMN](http://home.uchicago.edu/~jlmartin/Programs.htm)__ – Windows-only, documented as crash-prone, not updated, probably superseded by better alternatives.
+* __[EgoNet](https://sourceforge.net/projects/egonet/)__.
 * __[EgoWeb](http://www.rand.org/methods/egoweb.html)__ (RAND): Open-source, but no source online.
 * __[HistoGraph](http://histograph.io/)__ - Online tool to geocode stuff and plot geographic networks ([paper](https://www.academia.edu/7969449/histoGraph_A_Visualization_Tool_for_Collaborative_Analysis_of_Historical_Social_Networks_from_Multimedia_Collections)), but more about maps than about networks.
 * __[IBM SPSS Modeler Social Network Analysis](https://www.ibm.com/support/knowledgecenter/SS3RA7_15.0.0/com.ibm.spss.sna.doc/product_overview.htm)__ - Even the name of the software hurts the eye.
