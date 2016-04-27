@@ -26,6 +26,7 @@ These submissions have been rejected from the list after a contributor had a loo
 * __[NetDraw](https://sites.google.com/site/netdrawsoftware/home)__ - Windows-only, still updated but shows no particular awesomeness (sorry).
 * __[NetLogo](https://ccl.northwestern.edu/netlogo/)__ ([tutorial](https://archaeologicalnetworks.files.wordpress.com/2013/11/netlogo_networks_tutorial_v2.pdf)). Not awesome, though the ABM crowd might disagree.
 * __[Network Analysis And Visualization](http://networkviz.sourceforge.net/)__ – Mostly outdated or 404 links to Java libraries that offer less than those listed.
+* __[PARTNER](http://www.partnertool.net/)__ (Program to Analyze, Record, and Track Networks to Enhance Relationships) - Commercial? Analytics?
 * __[SAS Social Network Analysis](https://support.sas.com/software/products/sna/)__ - Windows-only, not about network analysis.
 * __[yEd / yFiles](https://www.yworks.com/products/yed)__ - Online and offline diagram editor, not free.
 
