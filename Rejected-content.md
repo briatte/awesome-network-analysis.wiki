@@ -1,9 +1,9 @@
 ## Systematic rejections
 
-* __Anything awesome about combinatorics__ – Off-topic, but likely to fit in the [Awesome Math](https://github.com/rossant/awesome-math#combinatorics) list.
-* __Anything awesome about Bayesian networks for causal inference, DAGs etc.__ – Off-topic, but also likely (just likely) to fit in the [Awesome Math](https://github.com/rossant/awesome-math#combinatorics) list.
-* __Anything awesome about (computational) neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
-* __Anything awesome about text re-use__ - Off-topic, even though it's a fascinating way to construct ties between writers.
+* Anything awesome about
+  * __Combinatorics__ – Off-topic, but likely to fit in the [Awesome Math](https://github.com/rossant/awesome-math#combinatorics) list.
+* __Networks for causal inference:__ Bayesian networks, DAGs, Markov graphs etc. – Off-topic, but also likely (just likely) to fit in the [Awesome Math](https://github.com/rossant/awesome-math) list.
+* __(Computational) neural networks__ – Off-topic, but likely to fit in the [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) list.
 * __Anything copy-pasted from the [Wikipedia English entry on SNA software](https://en.wikipedia.org/wiki/Social_network_analysis_software)__, which is [embarrassingly bad](https://en.wikipedia.org/wiki/Talk:Social_network_analysis_software).
 * __Anything too expensive for undergraduate students__ – Exceptions:
   * Software bought by universities (e.g. ArcGIS, Mathematica, MATLAB, Stata, UCINET, …).
