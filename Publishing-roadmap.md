@@ -7,4 +7,8 @@
 * [ ] Publish a CRAN Task View on Network Analysis with R
 * [ ] Publish a review article in the _Connections_ INSNA newsletter
 
-See the [CONTRIBUTING](https://github.com/briatte/awesome-network-analysis/blob/master/CONTRIBUTING.md) guide for releases and milestones.
+For more details, see
+
+- [CONTRIBUTING](https://github.com/briatte/awesome-network-analysis/blob/master/CONTRIBUTING.md)
+- [milestones](https://github.com/briatte/awesome-network-analysis/milestones)
+- [releases](https://github.com/briatte/awesome-network-analysis/releases)
