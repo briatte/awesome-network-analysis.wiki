@@ -4,8 +4,8 @@
 * [x] [Blog](http://f.briatte.org/r/awesome-network-analysis-list) and [tell Twitter](https://twitter.com/phnk/status/719582434317201408) ([#2](https://twitter.com/phnk/status/773136468369936384))
 * [x] Add link in the [Wikipedia English SNA entry](https://en.wikipedia.org/wiki/Social_network_analysis)
 * [x] Add link in the [Wikipedia English SNA Software entry](https://en.wikipedia.org/wiki/Social_network_analysis_software)
-* [ ] Ask on GitHub for
-  * [x] help with Julia packages](https://github.com/briatte/awesome-network-analysis/issues/42)
+* [ ] Ask on GitHub for help with the Software section:
+  * [x] [Julia packages](https://github.com/briatte/awesome-network-analysis/issues/42)
   * [ ] Same with C/C++ libraries, if relevant
   * [ ] Same with JavaScript libraries, if relevant
   * [ ] Same with MATLAB libraries, if relevant
